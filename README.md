@@ -82,6 +82,13 @@ npm test
 cd engine && python3 uji_aplikasi.py   # perlu Google Chrome
 ```
 
+## Keamanan
+
+- Tidak ada kunci API, server, atau basis data. Data uji disimpan di peramban masing-masing pengguna.
+- Teks dari pengguna selalu di-escape sebelum ditampilkan, dan rumus pada ekspor CSV dinetralkan.
+- `public/vercel.json` memasang *Content Security Policy* yang memblokir permintaan ke situs lain.
+- Aplikasi belum memiliki login dan pembagian peran. Keduanya wajib ada sebelum dipakai dapur sungguhan.
+
 ## Hasil uji
 
 | Uji | Hasil |
