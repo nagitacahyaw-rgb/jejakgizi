@@ -89,3 +89,10 @@ def test_neraca_berhenti_saat_data_bertentangan():
     A = [("a", 30.0), ("b", 28.0)]
     for x in ((A, 40, 2), (A, 58, 60), (A, 58, 5, {"a": 9}), (A, 58, 5, {"z": 5}), ([], 5, 0), ([("a", 5), ("a", 5)], 10, 0)):
         h = neraca(*x); assert h["status"] == "DITAHAN" and h["terbukti"] == 0
+
+
+def test_laporan_csv_menetralkan_rumus(tmp_path):
+    c = dict(tanggal="2026-12-25", asal="sisa_piring", kategori="Sayur", berat_kg=2.0, bahan='=HYPERLINK("http://x")')
+    tulis_csv([c], tmp_path / "a.csv")
+    baris = list(csv.reader(open(tmp_path / "a.csv", encoding="utf-8-sig")))
+    assert not any(sel[:1] in ("=", "+", "-", "@") for b in baris for sel in b)

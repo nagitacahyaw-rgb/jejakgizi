@@ -5,6 +5,7 @@ Kolom: No, Tanggal Pendataan, Berat per Kategori (kg), Total (kg), Keterangan Ba
 Kemasan tidak ikut dihitung sebagai sisa pangan; beratnya masuk catatan sampah.
 """
 import csv
+from xml.sax.saxutils import escape
 from collections import OrderedDict
 from .mesin import KATEGORI
 
@@ -32,12 +33,17 @@ def rekap(catatan):
     return hasil
 
 
+def aman_csv(v):
+    """Teks yang diawali tanda rumus diberi petik agar tidak dijalankan Excel."""
+    return "'" + v if isinstance(v, str) and v.lstrip()[:1] in ("=", "+", "-", "@") and v.strip() else v
+
+
 def tulis_csv(catatan, path):
     h = rekap(catatan)
     with open(path, "w", newline="", encoding="utf-8-sig") as fh:
         w = csv.writer(fh)
         for f in "AB":
-            w.writerow([JUDUL[f]]); w.writerow(KOLOM); w.writerows(h[f]); w.writerow([])
+            w.writerow([JUDUL[f]]); w.writerow(KOLOM); w.writerows([[aman_csv(v) for v in r] for r in h[f]]); w.writerow([])
     return h
 
 
@@ -49,10 +55,10 @@ def tulis_pdf(catatan, path, dapur="[Nama SPPG]"):
     h, st = rekap(catatan), getSampleStyleSheet()
     kecil = st["BodyText"].clone("k", fontSize=9, leading=11)
     isi = [Paragraph("Laporan Harian Sisa Pangan", st["Title"]),
-           Paragraph(f"{dapur}. Disusun otomatis oleh JejakGizi mengikuti Lampiran Peraturan BGN No. 1 Tahun 2026.", st["BodyText"])]
+           Paragraph(f"{escape(dapur)}. Disusun otomatis oleh JejakGizi mengikuti Lampiran Peraturan BGN No. 1 Tahun 2026.", st["BodyText"])]
     for f in "AB":
         baris = [[Paragraph(f"<b>{k}</b>", kecil) for k in KOLOM]]
-        baris += [[*(str(v).replace(".", ",") if isinstance(v, float) else v for v in r[:-1]), Paragraph(r[-1], kecil)] for r in h[f]]
+        baris += [[*(str(v).replace(".", ",") if isinstance(v, float) else v for v in r[:-1]), Paragraph(escape(r[-1]), kecil)] for r in h[f]]
         t = Table(baris, colWidths=[28, 80, 85, 75, 60, 60, 60, 300], repeatRows=1)
         t.setStyle(TableStyle([("GRID", (0, 0), (-1, -1), .5, colors.HexColor("#8a968d")), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
                                ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#eaf5ee")), ("FONTSIZE", (0, 0), (-1, -1), 9)]))
