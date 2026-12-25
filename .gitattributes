@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.pdf binary
+*.wasm binary
+*.bin binary
+public/index.html linguist-generated
+client/3d/tiga.min.js linguist-generated
