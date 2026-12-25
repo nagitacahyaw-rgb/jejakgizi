@@ -1,0 +1,33 @@
+name: Uji
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -r requirements.txt
+      - run: npm ci
+      - name: Rakit aplikasi dari sumber
+        run: npm run build
+      - name: Mesin keputusan, campuran, neraca, dan laporan
+        run: npm test
+      - name: Alur aplikasi di Chrome
+        run: python engine/uji_aplikasi.py
+      - name: Tata letak di 21 lebar layar
+        run: python engine/uji_tata_letak.py
+      - name: Masukan berbahaya
+        run: python engine/uji_keamanan.py
