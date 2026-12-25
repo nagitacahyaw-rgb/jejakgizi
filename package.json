@@ -1,0 +1,22 @@
+{
+  "name": "jejakgizi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ketertelusuran sisa pangan dapur MBG sampai pengolah maggot BSF",
+  "scripts": {
+    "build:3d": "esbuild client/3d/tiga.js --bundle --minify --format=iife --outfile=client/3d/tiga.min.js",
+    "build": "npm run build:3d && python3 client/bangun.py",
+    "dev": "python3 -m http.server 8000 -d public",
+    "test": "cd engine && python3 -m pytest -q"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "lucide-static": "^1.96.0",
+    "qrcode-generator": "^2.0.4",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0"
+  }
+}

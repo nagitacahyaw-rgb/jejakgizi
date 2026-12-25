@@ -1,0 +1,142 @@
+[
+ {
+  "n": "Nasi putih",
+  "f": "contoh/00.webp",
+  "t": 1,
+  "sumber": "LeFood-Set",
+  "benar": 0,
+  "tebak": 0,
+  "yakin": 0.995,
+  "jarak": 0.278
+ },
+ {
+  "n": "Pisang",
+  "f": "contoh/01.webp",
+  "t": 1,
+  "sumber": "FoodSeg103",
+  "benar": 3,
+  "tebak": 3,
+  "yakin": 0.896,
+  "jarak": 0.527
+ },
+ {
+  "n": "Nasi sisa",
+  "f": "contoh/02.webp",
+  "t": 0,
+  "sumber": "LeFood-Set",
+  "benar": 0,
+  "tebak": 0,
+  "yakin": 0.999,
+  "jarak": 0.228
+ },
+ {
+  "n": "Buncis",
+  "f": "contoh/03.webp",
+  "t": 0,
+  "sumber": "FoodSeg103",
+  "benar": 2,
+  "tebak": 2,
+  "yakin": 0.438,
+  "jarak": 0.347
+ },
+ {
+  "n": "Ayam",
+  "f": "contoh/04.webp",
+  "t": 1,
+  "sumber": "LeFood-Set",
+  "benar": 1,
+  "tebak": 1,
+  "yakin": 1.0,
+  "jarak": 0.214
+ },
+ {
+  "n": "Sayur rebus",
+  "f": "contoh/05.webp",
+  "t": 0,
+  "sumber": "FoodSeg103",
+  "benar": 2,
+  "tebak": 2,
+  "yakin": 0.618,
+  "jarak": 0.333
+ },
+ {
+  "n": "Tahu",
+  "f": "contoh/06.webp",
+  "t": 0,
+  "sumber": "LeFood-Set",
+  "benar": 1,
+  "tebak": 1,
+  "yakin": 0.909,
+  "jarak": 0.335
+ },
+ {
+  "n": "Nasi",
+  "f": "contoh/07.webp",
+  "t": 0,
+  "sumber": "LeFood-Set",
+  "benar": 0,
+  "tebak": 0,
+  "yakin": 1.0,
+  "jarak": 0.255
+ },
+ {
+  "n": "Piring kosong",
+  "f": "contoh/08.webp",
+  "t": 1,
+  "sumber": "LeFood-Set",
+  "benar": 4,
+  "tebak": 4,
+  "yakin": 0.983,
+  "jarak": 0.114
+ },
+ {
+  "n": "Kemasan susu",
+  "f": "contoh/09.webp",
+  "t": 1,
+  "sumber": "Grocery Store",
+  "benar": 4,
+  "tebak": 4,
+  "yakin": 0.986,
+  "jarak": 0.163
+ },
+ {
+  "n": "Tempe goreng",
+  "f": "contoh/10.webp",
+  "t": 0,
+  "sumber": "LeFood-Set",
+  "benar": 1,
+  "tebak": 1,
+  "yakin": 0.879,
+  "jarak": 0.287
+ },
+ {
+  "n": "Telur ceplok",
+  "f": "contoh/11.webp",
+  "t": 0,
+  "sumber": "LeFood-Set",
+  "benar": 1,
+  "tebak": 1,
+  "yakin": 0.953,
+  "jarak": 0.303
+ },
+ {
+  "n": "Brokoli",
+  "f": "contoh/12.webp",
+  "t": 1,
+  "sumber": "FoodSeg103",
+  "benar": 2,
+  "tebak": 2,
+  "yakin": 0.99,
+  "jarak": 0.346
+ },
+ {
+  "n": "Wortel",
+  "f": "contoh/13.webp",
+  "t": 0,
+  "sumber": "FoodSeg103",
+  "benar": 2,
+  "tebak": 1,
+  "yakin": 0.343,
+  "jarak": 0.48
+ }
+]

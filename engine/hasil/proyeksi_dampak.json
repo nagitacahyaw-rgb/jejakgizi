@@ -1,0 +1,77 @@
+{
+ "faktor_tpa": 1.12,
+ "dampak": {
+  "28,6 (Garda Pangan, 913,8 kg / 32 mitra)": {
+   "ton": 6.282375,
+   "dimakan": 0.6282375,
+   "maggot": 1.00518,
+   "kasgot": 1.608288,
+   "nilai_juta": [
+    6.031079999999999,
+    10.0518
+   ],
+   "emisi_bila_tadinya_tpa": 6.7906191375,
+   "emisi_bila_tadinya_pakan": 0.0
+  },
+  "52 (batas bawah Ghani, 2026)": {
+   "ton": 11.44,
+   "dimakan": 1.144,
+   "maggot": 1.8304,
+   "kasgot": 2.9286399999999997,
+   "nilai_juta": [
+    10.9824,
+    18.304000000000002
+   ],
+   "emisi_bila_tadinya_tpa": 12.365496,
+   "emisi_bila_tadinya_pakan": 0.0
+  },
+  "100 (nilai tengah Ghani, 2026)": {
+   "ton": 21.9956,
+   "dimakan": 2.19956,
+   "maggot": 3.519296,
+   "kasgot": 5.6308736,
+   "nilai_juta": [
+    21.115776,
+    35.19296
+   ],
+   "emisi_bila_tadinya_tpa": 23.77504404,
+   "emisi_bila_tadinya_pakan": 0.0
+  }
+ },
+ "seratus_dapur": {
+  "28,6 (Garda Pangan, 913,8 kg / 32 mitra)": {
+   "ton": 628.2375,
+   "co2e": 679.06191375
+  },
+  "52 (batas bawah Ghani, 2026)": {
+   "ton": 1144.0,
+   "co2e": 1236.5496
+  },
+  "100 (nilai tengah Ghani, 2026)": {
+   "ton": 2199.56,
+   "co2e": 2377.5044040000002
+  }
+ },
+ "titik_impas": {
+  "Aplikasi": {
+   "margin_ribu": 200,
+   "dapur_tutup_biaya_tetap": 45,
+   "dapur_modal_kembali_24_bulan": null
+  },
+  "Stasiun 500": {
+   "margin_ribu": 200,
+   "dapur_tutup_biaya_tetap": 45,
+   "dapur_modal_kembali_24_bulan": 270
+  },
+  "Stasiun 750": {
+   "margin_ribu": 450,
+   "dapur_tutup_biaya_tetap": 20,
+   "dapur_modal_kembali_24_bulan": 32
+  },
+  "Stasiun 1000": {
+   "margin_ribu": 700,
+   "dapur_tutup_biaya_tetap": 13,
+   "dapur_modal_kembali_24_bulan": 17
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "hari": 5000,
+ "kiriman": 29951,
+ "kg_per_hari": 389.1589025499497,
+ "lemak_kiriman": {
+  "median": 13.290855621775258,
+  "q1": 8.719077202731714,
+  "q3": 18.43953081135465,
+  "di_atas_16_persen": 36.219157957998064
+ },
+ "galat": {
+  "menu": {
+   "rerata_mutlak": 1.3188471589060333,
+   "bias": -0.1852309024122576,
+   "p90": 2.979992544604899
+  },
+  "profil": {
+   "rerata_mutlak": 3.891441153623466,
+   "bias": -1.9088715532693679,
+   "p90": 8.417726344702752
+  }
+ },
+ "kebijakan": {
+  "campur semua": {
+   "hari_lewat_16_persen": 27.9,
+   "massa_ke_maggot_persen": 100.0
+  },
+  "tolak per kiriman, taksiran menu": {
+   "hari_lewat_16_persen": 0.66,
+   "massa_ke_maggot_persen": 63.981466361472016
+  },
+  "tolak per kiriman, taksiran profil": {
+   "hari_lewat_16_persen": 9.64,
+   "massa_ke_maggot_persen": 79.60139541221542
+  }
+ },
+ "batas_kerja": {
+  "profil": [
+   {
+    "batas": 16,
+    "hari_lewat_16_persen": 27.12,
+    "massa_ke_maggot_persen": 99.23345375570483
+   },
+   {
+    "batas": 15,
+    "hari_lewat_16_persen": 25.88,
+    "massa_ke_maggot_persen": 98.23537179792412
+   },
+   {
+    "batas": 14,
+    "hari_lewat_16_persen": 23.34,
+    "massa_ke_maggot_persen": 96.31512810630487
+   },
+   {
+    "batas": 13,
+    "hari_lewat_16_persen": 18.58,
+    "massa_ke_maggot_persen": 92.93423270690893
+   },
+   {
+    "batas": 12,
+    "hari_lewat_16_persen": 13.52,
+    "massa_ke_maggot_persen": 87.41777336909416
+   },
+   {
+    "batas": 11,
+    "hari_lewat_16_persen": 9.26,
+    "massa_ke_maggot_persen": 78.84417649725339
+   },
+   {
+    "batas": 10,
+    "hari_lewat_16_persen": 5.22,
+    "massa_ke_maggot_persen": 66.61768175604541
+   }
+  ],
+  "menu": [
+   {
+    "batas": 16,
+    "hari_lewat_16_persen": 19.36,
+    "massa_ke_maggot_persen": 95.25587948020276
+   },
+   {
+    "batas": 15,
+    "hari_lewat_16_persen": 7.36,
+    "massa_ke_maggot_persen": 91.93579188027066
+   },
+   {
+    "batas": 14,
+    "hari_lewat_16_persen": 1.52,
+    "massa_ke_maggot_persen": 87.31080120199934
+   },
+   {
+    "batas": 13,
+    "hari_lewat_16_persen": 0.18,
+    "massa_ke_maggot_persen": 81.1617429359903
+   },
+   {
+    "batas": 12,
+    "hari_lewat_16_persen": 0.02,
+    "massa_ke_maggot_persen": 73.5014928398175
+   },
+   {
+    "batas": 11,
+    "hari_lewat_16_persen": 0.02,
+    "massa_ke_maggot_persen": 64.78338270394921
+   },
+   {
+    "batas": 10,
+    "hari_lewat_16_persen": 0.0,
+    "massa_ke_maggot_persen": 55.20722415668265
+   }
+  ]
+ },
+ "kepekaan_bias": {
+  "13": {
+   "0": 0.18,
+   "1": 1.46,
+   "2": 11.08,
+   "3": 38.32,
+   "4": 70.28
+  },
+  "12": {
+   "0": 0.02,
+   "1": 0.22,
+   "2": 1.76,
+   "3": 11.1,
+   "4": 43.34
+  },
+  "11": {
+   "0": 0.02,
+   "1": 0.02,
+   "2": 0.2,
+   "3": 1.36,
+   "4": 11.12
+  },
+  "10": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.04,
+   "3": 0.1,
+   "4": 1.06
+  },
+  "tolak per kiriman": {
+   "0": 0.66,
+   "1": 1.48,
+   "2": 4.78,
+   "3": 9.92,
+   "4": 19.8
+  }
+ }
+}

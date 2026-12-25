@@ -1,0 +1,55 @@
+﻿pemeriksaan,hasil,keterangan
+Model foto berjalan pada wadah contoh,LULUS,W-01 Sumber Karbohidrat -> Karbo 0.99; W-02 Buah -> Buah 0.90; W-03 Sumber Karbohidrat -> Karbo 1.00; W-04 Sayur -> Sayur 0.44 ditolak; W-05 Sumber Protein -> Protein 1.00; W-06 Sayur -> Sayur 0.62; W-07 Sumber Protein -> Protein 0.91; W-12 Sumber Karbohidrat -> Karbo 1.00
+Foto contoh dikenali sebagai Sumber Karbohidrat,LULUS,"Model menebak sumber karbohidrat dengan keyakinan 99% dalam 36 milidetik, di perangkat ini"
+Foto contoh dikenali sebagai Sumber Protein,LULUS,"Model menebak sumber protein dengan keyakinan 100% dalam 37 milidetik, di perangkat ini. P"
+Foto contoh dikenali sebagai Sayur,LULUS,"Model menebak sayur dengan keyakinan 99% dalam 33 milidetik, di perangkat ini. Petugas tet"
+Foto contoh dikenali sebagai Buah,LULUS,"Model menebak buah dengan keyakinan 90% dalam 32 milidetik, di perangkat ini. Petugas teta"
+Gerbang tolak menahan piring kosong,LULUS,Model tidak menebak: bukan makanan atau wadah kosong. Pilih kategorinya sendiri.
+Gerbang tolak menahan kemasan,LULUS,Model tidak menebak: bukan makanan atau wadah kosong. Pilih kategorinya sendiri.
+Pencarian menu TKPI,LULUS,"Tahu goreng protein, lemak 37,4%"
+Menu mengisi lemak dan kategori,LULUS,"Tahu goreng lemak 37,4% berat kering, bahan kering 22,7%, dari TKPI Ganti"
+Lolos dua gerbang masuk antrean,LULUS,
+Antrean tampil di dasbor,LULUS,
+Data bertahan setelah muat ulang,LULUS,
+Setujui menambah pangan dimakan,LULUS,"14 -> 20,2 kg"
+Jejak wadah lengkap dari timbangan sampai jalur,LULUS,
+Gas naik langsung ke maggot,LULUS,
+Paspor terbit otomatis,LULUS,
+Kiriman pengolah bertambah,LULUS,52 kg -> 57 kg
+"Tanpa nama menu, batas kerja turun ke 10%",LULUS,13% kerja -> 10% kerja
+Berjamur ke kompos,LULUS,
+Umur 3 jam 30 menit masih menunggu petugas,LULUS,
+Umur 3 jam 35 menit tertahan,LULUS,
+Di atas 16% memicu peringatan merah,LULUS,"23,8%"
+Optimalkan menurunkan lemak ke batas kerja,LULUS,12.9%
+Rekomendasi kompos tampil,LULUS,
+Tiket gabungan hanya memberi rentang per dapur,LULUS,Baru 81% massa yang terbukti per dapur
+Paspor dipindai menutup rentang,LULUS,Seluruh massa terbukti sampai ke asal dapurnya
+Neraca CSV memuat tiap dapur dan total,LULUS,
+Angka ditolak yang tidak cocok menghentikan klaim,LULUS,Berat ditolak per dapur tidak cocok dengan total di pengolah.
+Berat hilang di jalan menghentikan klaim,LULUS,Selisih timbang melewati toleransi. Klaim dihentikan sampai selisihnya dijelaskan.
+Sisa yang diolah sekolah dicatat terpisah,LULUS,
+Total laporan sama dengan data,LULUS,96.7 kg
+Cetak laporan,LULUS,
+Wadah tanpa asal tidak masuk Format A,LULUS,
+Halaman model menampilkan jejak foto,LULUS,Tebakan model Sumber Protein Keyakinan 95%
+SHA-256 bobot cocok dengan kartu,LULUS,aa713d4f7bc53e84
+Set latih berisi label petugas,LULUS,3 label
+"100.000 wadah, sensor dicabut: 0 lolos",LULUS,"tidak aman 59931, lolos JejakGizi 0, lolos prototipe awal 8761"
+"100.000 wadah, jam kosong: 0 lolos",LULUS,"tidak aman 60048, lolos JejakGizi 0, lolos prototipe awal 8274"
+"100.000 wadah, AI salah: 0 lolos",LULUS,"tidak aman 60167, lolos JejakGizi 0, lolos prototipe awal 6322"
+"100.000 wadah, petugas asal setuju: 0 lolos",LULUS,"tidak aman 59806, lolos JejakGizi 0, lolos prototipe awal 7365"
+"100.000 wadah, lima sabotase sekaligus: 0 lolos",LULUS,"tidak aman 59962, lolos JejakGizi 0, lolos prototipe awal 14917"
+Jam yang dipalsukan memang menembus dan dilaporkan,LULUS,3441 dari 59821 (5.8%)
+30 skenario lulus,LULUS,"30 / 30 skenario dijalankan, 1 milidetik | 30 sesuai harapan | 0% makanan tidak aman lolos, dari 17 kasus | 16,0% lemak campuran tertinggi, batas 16%"
+Log CSV 30 baris,LULUS,
+Seluruh kombinasi di peramban,LULUS,0 lolos keliru dari 309.876
+Jalur tertutup tepat pada 4 jam 0 menit 0 detik,LULUS,"['DIMAKAN', 'MAGGOT', 'MAGGOT']"
+Lewat 4 jam: W-01 yang belum disalurkan dialihkan,LULUS,Lewat 4 jam sebelum sempat disalurkan.
+Antrean W-12 yang tidak diputuskan ditutup sendiri,LULUS,Lewat 4 jam sebelum sempat disalurkan.
+W-02 yang sudah disalurkan tetap tercatat dimakan,LULUS,
+Reset data,LULUS,
+Tidak ada luapan pada enam lebar layar,LULUS,[]
+Tidak ada permintaan ke internet,LULUS,[]
+Tidak ada galat peramban,LULUS,[]
+QR terbaca pemindai,LULUS,"PASPOR LIMBAH JEJAKGIZI; ID paspor: PL-261224-W14; Asal: Dapur SPPG Surabaya-01; Isi: Ayam goreng kalasan, paha; Kategori: Sumber Protein; Berat: 5 kg; Matang: 10.20; Perkiraan tiba: 14.15; Bahan kering: 54%; Perkiraan lemak: 22,7% berat kering; Sumber angka lemak: TKPI, Ayam goreng kalasan, paha; J"

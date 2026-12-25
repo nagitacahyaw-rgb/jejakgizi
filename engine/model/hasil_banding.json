@@ -1,0 +1,192 @@
+[
+ {
+  "nama": "MobileNetV3-S 0.5",
+  "arsitektur": "mobilenetv3_small_050",
+  "sebelum": {
+   "LeFood-Set": 0.42302357836338417
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7215496368038741,
+   "LeFood-Set": 0.970873786407767,
+   "Grocery Store": 0.68875,
+   "piring": 0.813265306122449,
+   "semua": 0.7771739130434783,
+   "salah_yakin": 0.018877551020408164,
+   "bukan_makanan_lolos": 0.025826446280991736,
+   "makanan_ditolak": 0.01173469387755102
+  },
+  "ms": 4.326502499907292,
+  "mb": 2.272896
+ },
+ {
+  "nama": "MobileNetV3-S",
+  "arsitektur": "mobilenetv3_small_100",
+  "sebelum": {
+   "LeFood-Set": 0.636615811373093
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7522195318805488,
+   "LeFood-Set": 0.957004160887656,
+   "Grocery Store": 0.77625,
+   "piring": 0.8275510204081633,
+   "semua": 0.8126811594202898,
+   "salah_yakin": 0.017346938775510204,
+   "bukan_makanan_lolos": 0.01962809917355372,
+   "makanan_ditolak": 0.011224489795918367
+  },
+  "ms": 5.453491500020391,
+  "mb": 6.071424
+ },
+ {
+  "nama": "MobileNetV3-L",
+  "arsitektur": "mobilenetv3_large_100",
+  "sebelum": {
+   "LeFood-Set": 0.6671289875173371
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7958030669895076,
+   "LeFood-Set": 0.9833564493758669,
+   "Grocery Store": 0.81125,
+   "piring": 0.8647959183673469,
+   "semua": 0.8492753623188406,
+   "salah_yakin": 0.013775510204081633,
+   "bukan_makanan_lolos": 0.013429752066115703,
+   "makanan_ditolak": 0.00816326530612245
+  },
+  "ms": 20.50937650005835,
+  "mb": 16.808128
+ },
+ {
+  "nama": "MobileNetV2",
+  "arsitektur": "mobilenetv2_100",
+  "sebelum": {
+   "LeFood-Set": 0.7128987517337032
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7522195318805488,
+   "LeFood-Set": 0.9639389736477115,
+   "Grocery Store": 0.79375,
+   "piring": 0.8301020408163265,
+   "semua": 0.8195652173913044,
+   "salah_yakin": 0.02142857142857143,
+   "bukan_makanan_lolos": 0.02066115702479339,
+   "makanan_ditolak": 0.013775510204081633
+  },
+  "ms": 27.811201500071547,
+  "mb": 8.895488
+ },
+ {
+  "nama": "EfficientNet-Lite0",
+  "arsitektur": "efficientnet_lite0",
+  "sebelum": {
+   "LeFood-Set": 0.6560332871012483
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7788539144471348,
+   "LeFood-Set": 0.9722607489597781,
+   "Grocery Store": 0.8275,
+   "piring": 0.85,
+   "semua": 0.8434782608695652,
+   "salah_yakin": 0.014285714285714285,
+   "bukan_makanan_lolos": 0.014462809917355372,
+   "makanan_ditolak": 0.0066326530612244895
+  },
+  "ms": 22.238687000026403,
+  "mb": 13.484032
+ },
+ {
+  "nama": "EfficientNet-B0",
+  "arsitektur": "efficientnet_b0",
+  "sebelum": {
+   "LeFood-Set": 0.6615811373092927
+  },
+  "sesudah": {
+   "FoodSeg103": 0.784503631961259,
+   "LeFood-Set": 0.970873786407767,
+   "Grocery Store": 0.8025,
+   "piring": 0.8530612244897959,
+   "semua": 0.8384057971014492,
+   "salah_yakin": 0.017857142857142856,
+   "bukan_makanan_lolos": 0.013429752066115703,
+   "makanan_ditolak": 0.007653061224489796
+  },
+  "ms": 26.154882499895393,
+  "mb": 16.030192
+ },
+ {
+  "nama": "ConvNeXt-Atto",
+  "arsitektur": "convnext_atto",
+  "sebelum": {
+   "LeFood-Set": 0.7780859916782247
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7578692493946732,
+   "LeFood-Set": 0.9389736477115118,
+   "Grocery Store": 0.83625,
+   "piring": 0.8244897959183674,
+   "semua": 0.8278985507246377,
+   "salah_yakin": 0.009183673469387756,
+   "bukan_makanan_lolos": 0.024793388429752067,
+   "makanan_ditolak": 0.01479591836734694
+  },
+  "ms": 19.48079599992525,
+  "mb": 13.49808
+ },
+ {
+  "nama": "ConvNeXt-Nano",
+  "arsitektur": "convnext_nano",
+  "sebelum": {
+   "LeFood-Set": 0.6851595006934813
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7562550443906376,
+   "LeFood-Set": 0.9680998613037448,
+   "Grocery Store": 0.8475,
+   "piring": 0.8341836734693877,
+   "semua": 0.8380434782608696,
+   "salah_yakin": 0.013265306122448979,
+   "bukan_makanan_lolos": 0.023760330578512397,
+   "makanan_ditolak": 0.010714285714285714
+  },
+  "ms": 68.03174750007202,
+  "mb": 59.81024
+ },
+ {
+  "nama": "ResNet-50",
+  "arsitektur": "resnet50",
+  "sebelum": {
+   "LeFood-Set": 0.7045769764216366
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7925746569814366,
+   "LeFood-Set": 0.9625520110957004,
+   "Grocery Store": 0.86375,
+   "piring": 0.8551020408163266,
+   "semua": 0.8576086956521739,
+   "salah_yakin": 0.01989795918367347,
+   "bukan_makanan_lolos": 0.015495867768595042,
+   "makanan_ditolak": 0.009183673469387756
+  },
+  "ms": 99.54079500016633,
+  "mb": 94.032128
+ },
+ {
+  "nama": "ViT-S/16",
+  "arsitektur": "vit_relpos_small_patch16_224",
+  "sebelum": {
+   "LeFood-Set": 0.694868238557559
+  },
+  "sesudah": {
+   "FoodSeg103": 0.7594834543987087,
+   "LeFood-Set": 0.9528432732316228,
+   "Grocery Store": 0.8775,
+   "piring": 0.8306122448979592,
+   "semua": 0.8442028985507246,
+   "salah_yakin": 0.01173469387755102,
+   "bukan_makanan_lolos": 0.02066115702479339,
+   "makanan_ditolak": 0.013775510204081633
+  },
+  "ms": 159.42675199994483,
+  "mb": 86.39568
+ }
+]

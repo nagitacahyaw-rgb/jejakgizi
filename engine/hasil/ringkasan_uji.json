@@ -1,0 +1,53 @@
+{
+ "skenario": {
+  "total": 60,
+  "lulus": 60,
+  "mesin": 45,
+  "campuran": 15
+ },
+ "skenario_tidak_aman": {
+  "jumlah": 27,
+  "lolos_v2": 0,
+  "lolos_v1": 12,
+  "id_v1": [
+   "K12",
+   "K13",
+   "K22",
+   "K25",
+   "K26",
+   "K27",
+   "K28",
+   "K29",
+   "K35",
+   "K39",
+   "K41",
+   "K42"
+  ]
+ },
+ "kisi": {
+  "kombinasi": 312768,
+  "tidak_aman": 309876,
+  "lolos_keliru_v2": 0,
+  "lolos_tanpa_setuju": 0,
+  "lolos_keliru_v1": 18428,
+  "beda_python_web": 0,
+  "layak_ditahan_cadangan": 120,
+  "layak_total": 964,
+  "detik": 0.7
+ },
+ "campur_acak": {
+  "kasus": 2000,
+  "beda_python_web": 0,
+  "lewat_batas": 0
+ },
+ "mutasi": {
+  "total": 21,
+  "tertangkap": 21,
+  "lolos": []
+ },
+ "laporan": {
+  "total_A": 23.0,
+  "total_B": 52.0,
+  "total": 75.0
+ }
+}

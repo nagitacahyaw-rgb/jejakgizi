@@ -1,0 +1,22 @@
+﻿kerusakan yang ditanam,hasil,tertangkap oleh skenario
+Gerbang asal dihapus,tertangkap,K15
+Batas waktu dihapus,tertangkap,K10
+Batas digeser satu menit,tertangkap,K09
+Cadangan salur dihapus,tertangkap,K10
+Umur kosong dianggap 0,tertangkap,K25
+Umur negatif diterima,tertangkap,K26
+Sensor gas diabaikan,tertangkap,K20
+Sensor putus dianggap normal,tertangkap,K22
+Kondisi fisik diabaikan,tertangkap,K28
+Fisik belum diperiksa dianggap baik,tertangkap,K28
+Persetujuan petugas dilewati,tertangkap,K05
+Sensor normal meloloskan,tertangkap,K10
+Kemasan dihitung pangan,tertangkap,K38
+Jenis tak dikenal diterima,tertangkap,K41
+Angka tak hingga diterima,tertangkap,K29
+Berat nol diterima,tertangkap,K30
+Batas lemak 16 menjadi 18,tertangkap,C04
+Bahan kering diabaikan,tertangkap,C09
+Urutan kiriman dibalik,tertangkap,C08
+Pembulatan ke atas,tertangkap,C04
+Data lemak kosong tidak ditahan,tertangkap,C11

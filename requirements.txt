@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+openpyxl
+pytest
+reportlab
+scikit-learn
+playwright
+pillow

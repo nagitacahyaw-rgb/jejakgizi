@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vercel
+.env*
+.DS_Store
+Thumbs.db
+
+# Berkas pribadi, jangan masuk repo
+Proposal_*
+KTM*
+*Surat_Pernyataan*

@@ -1,0 +1,281 @@
+{
+ "pakai": "MobileNetV3-L",
+ "versi": "foto-1.0",
+ "sumbu": [
+  3.0959999999999996,
+  215.19000000000003,
+  80,
+  88
+ ],
+ "tik": [
+  5,
+  10,
+  20,
+  50,
+  100,
+  200
+ ],
+ "pareto": [
+  {
+   "nama": "MobileNetV3-S 0.5",
+   "ms": 4.3,
+   "mb": 2.3,
+   "sebelum": 42.3,
+   "sesudah": 97.1,
+   "piring": 81.3,
+   "lx": 10,
+   "ly": 16,
+   "la": "start"
+  },
+  {
+   "nama": "MobileNetV3-S",
+   "ms": 5.5,
+   "mb": 6.1,
+   "sebelum": 63.7,
+   "sesudah": 95.7,
+   "piring": 82.8,
+   "lx": 12,
+   "ly": 5,
+   "la": "start"
+  },
+  {
+   "nama": "MobileNetV3-L",
+   "ms": 20.5,
+   "mb": 16.8,
+   "sebelum": 66.7,
+   "sesudah": 98.3,
+   "piring": 86.5,
+   "pakai": 1,
+   "lx": 0,
+   "ly": -18,
+   "la": "middle"
+  },
+  {
+   "nama": "MobileNetV2",
+   "ms": 27.8,
+   "mb": 8.9,
+   "sebelum": 71.3,
+   "sesudah": 96.4,
+   "piring": 83.0,
+   "lx": 12,
+   "ly": 5,
+   "la": "start"
+  },
+  {
+   "nama": "EfficientNet-Lite0",
+   "ms": 22.2,
+   "mb": 13.5,
+   "sebelum": 65.6,
+   "sesudah": 97.2,
+   "piring": 85.0,
+   "lx": 0,
+   "ly": 24,
+   "la": "middle"
+  },
+  {
+   "nama": "EfficientNet-B0",
+   "ms": 26.2,
+   "mb": 16.0,
+   "sebelum": 66.2,
+   "sesudah": 97.1,
+   "piring": 85.3,
+   "lx": 12,
+   "ly": 1,
+   "la": "start"
+  },
+  {
+   "nama": "ConvNeXt-Atto",
+   "ms": 19.5,
+   "mb": 13.5,
+   "sebelum": 77.8,
+   "sesudah": 93.9,
+   "piring": 82.4,
+   "lx": 0,
+   "ly": 22,
+   "la": "middle"
+  },
+  {
+   "nama": "ConvNeXt-Nano",
+   "ms": 68.0,
+   "mb": 59.8,
+   "sebelum": 68.5,
+   "sesudah": 96.8,
+   "piring": 83.4,
+   "lx": 0,
+   "ly": -13,
+   "la": "middle"
+  },
+  {
+   "nama": "ResNet-50",
+   "ms": 99.5,
+   "mb": 94.0,
+   "sebelum": 70.5,
+   "sesudah": 96.3,
+   "piring": 85.5,
+   "lx": 0,
+   "ly": -13,
+   "la": "middle"
+  },
+  {
+   "nama": "ViT-S/16",
+   "ms": 159.4,
+   "mb": 86.4,
+   "sebelum": 69.5,
+   "sesudah": 95.3,
+   "piring": 83.1,
+   "lx": 0,
+   "ly": 22,
+   "la": "middle"
+  }
+ ],
+ "ms_perangkat": 38,
+ "banding": [
+  [
+   "Benar pada foto piring",
+   "43,8%",
+   "86,5%"
+  ],
+  [
+   "Benar pada hidangan Indonesia baru",
+   "35,9%",
+   "98,3%"
+  ],
+  [
+   "Benar saat berani menebak",
+   "53,1%",
+   "92,2%"
+  ],
+  [
+   "Bukan makanan yang tetap ditebak",
+   "39,0%",
+   "0,7%"
+  ],
+  [
+   "Yakin di atas 90% tetapi salah",
+   "–",
+   "1,1%"
+  ]
+ ],
+ "catatan": "1.960 foto piring dan 968 foto bukan makanan dari dataset terbuka. Belum diuji dengan foto wadah dapur.",
+ "konfusi": [
+  [
+   497,
+   63,
+   25,
+   6,
+   6
+  ],
+  [
+   50,
+   809,
+   28,
+   3,
+   7
+  ],
+  [
+   14,
+   24,
+   266,
+   12,
+   2
+  ],
+  [
+   5,
+   6,
+   13,
+   123,
+   1
+  ],
+  [
+   2,
+   7,
+   2,
+   2,
+   955
+  ]
+ ],
+ "belajar": [
+  [
+   0,
+   66.7,
+   66.7,
+   66.7
+  ],
+  [
+   10,
+   81.2,
+   78.9,
+   84.5
+  ],
+  [
+   25,
+   85.2,
+   84.0,
+   86.3
+  ],
+  [
+   50,
+   88.7,
+   86.3,
+   90.8
+  ],
+  [
+   100,
+   92.5,
+   91.1,
+   93.8
+  ],
+  [
+   200,
+   94.1,
+   93.2,
+   95.0
+  ],
+  [
+   400,
+   95.8,
+   95.1,
+   96.5
+  ]
+ ],
+ "n80": 50,
+ "gerbang": {
+  "bukan": 0.5,
+  "jarak": 0.62,
+  "yakin": 0.6
+ },
+ "kartu": [
+  [
+   "Versi",
+   "foto-1.0"
+  ],
+  [
+   "Tulang punggung",
+   "MobileNetV3-L, beku"
+  ],
+  [
+   "Kepala",
+   "regresi logistik, 5 kelas"
+  ],
+  [
+   "Data latih",
+   "3.698 foto"
+  ],
+  [
+   "LeFood-Set",
+   "908, CC BY 4.0"
+  ],
+  [
+   "FoodSeg103",
+   "1.495, Apache 2.0"
+  ],
+  [
+   "Grocery Store",
+   "1.295, MIT"
+  ],
+  [
+   "Ukuran",
+   "4,9 MB"
+  ]
+ ]
+}

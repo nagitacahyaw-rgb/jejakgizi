@@ -1,0 +1,204 @@
+{
+ "kebijakan": {
+  "tanpa": {
+   "hari_lewat_batas_persen": 29.0,
+   "massa_ke_maggot_persen": 100.0,
+   "kiriman_berlemak_terpakai_persen": 100.0
+  },
+  "tolak": {
+   "hari_lewat_batas_persen": 0.0,
+   "massa_ke_maggot_persen": 69.46814585717082,
+   "kiriman_berlemak_terpakai_persen": 0.0
+  },
+  "v1": {
+   "hari_lewat_batas_persen": 20.74,
+   "massa_ke_maggot_persen": 95.17548153408586,
+   "kiriman_berlemak_terpakai_persen": 84.19840982029763
+  },
+  "jejakgizi": {
+   "hari_lewat_batas_persen": 0.0,
+   "massa_ke_maggot_persen": 94.24757886891611,
+   "kiriman_berlemak_terpakai_persen": 81.15928006149296
+  }
+ },
+ "kebijakan_rerata_masuk_kg_hari": 388.99828873218905,
+ "pembanding_galat": {
+  "campur semua": {
+   "hari_lewat_16_persen": 32.7,
+   "massa_ke_maggot_persen": 100.0
+  },
+  "tolak per kiriman di atas 16%": {
+   "hari_lewat_16_persen": 0.6666666666666666,
+   "massa_ke_maggot_persen": 69.18328472300837
+  }
+ },
+ "batas_kerja": [
+  {
+   "batas": 16,
+   "hari_lewat_16_persen": 24.566666666666666,
+   "massa_ke_maggot_persen": 94.06423159968581
+  },
+  {
+   "batas": 15,
+   "hari_lewat_16_persen": 16.3,
+   "massa_ke_maggot_persen": 90.97224191421661
+  },
+  {
+   "batas": 14,
+   "hari_lewat_16_persen": 8.533333333333333,
+   "massa_ke_maggot_persen": 87.25499094277762
+  },
+  {
+   "batas": 13,
+   "hari_lewat_16_persen": 2.433333333333333,
+   "massa_ke_maggot_persen": 82.9306300214055
+  },
+  {
+   "batas": 12,
+   "hari_lewat_16_persen": 0.4666666666666667,
+   "massa_ke_maggot_persen": 77.98245918109707
+  }
+ ],
+ "cadangan": [
+  {
+   "sb_menit": 0,
+   "cadangan": 0,
+   "lolos_keliru_persen": 5.5845,
+   "keliru_dari_yang_lolos_persen": 8.381888097403708,
+   "makanan_aman_terbuang_persen": 0.0
+  },
+  {
+   "sb_menit": 0,
+   "cadangan": 15,
+   "lolos_keliru_persen": 1.5807000000000002,
+   "keliru_dari_yang_lolos_persen": 2.531485419976426,
+   "makanan_aman_terbuang_persen": 0.29553761142046453
+  },
+  {
+   "sb_menit": 0,
+   "cadangan": 30,
+   "lolos_keliru_persen": 0.0,
+   "keliru_dari_yang_lolos_persen": 0.0,
+   "makanan_aman_terbuang_persen": 4.539221805564429
+  },
+  {
+   "sb_menit": 0,
+   "cadangan": 45,
+   "lolos_keliru_persen": 0.0,
+   "keliru_dari_yang_lolos_persen": 0.0,
+   "makanan_aman_terbuang_persen": 11.3487098079497
+  },
+  {
+   "sb_menit": 0,
+   "cadangan": 60,
+   "lolos_keliru_persen": 0.0,
+   "keliru_dari_yang_lolos_persen": 0.0,
+   "makanan_aman_terbuang_persen": 18.179003396061354
+  },
+  {
+   "sb_menit": 10,
+   "cadangan": 0,
+   "lolos_keliru_persen": 5.6292,
+   "keliru_dari_yang_lolos_persen": 8.593188281682917,
+   "makanan_aman_terbuang_persen": 1.9049397702866748
+  },
+  {
+   "sb_menit": 10,
+   "cadangan": 15,
+   "lolos_keliru_persen": 2.1165,
+   "keliru_dari_yang_lolos_persen": 3.4508170928353765,
+   "makanan_aman_terbuang_persen": 2.988959933684243
+  },
+  {
+   "sb_menit": 10,
+   "cadangan": 30,
+   "lolos_keliru_persen": 0.3381,
+   "keliru_dari_yang_lolos_persen": 0.5918330194161842,
+   "makanan_aman_terbuang_persen": 6.965447983578331
+  },
+  {
+   "sb_menit": 10,
+   "cadangan": 45,
+   "lolos_keliru_persen": 0.014799999999999999,
+   "keliru_dari_yang_lolos_persen": 0.027921420068332016,
+   "makanan_aman_terbuang_persen": 13.188120174373744
+  },
+  {
+   "sb_menit": 10,
+   "cadangan": 60,
+   "lolos_keliru_persen": 0.00019999999999999998,
+   "keliru_dari_yang_lolos_persen": 0.00040966313400490775,
+   "makanan_aman_terbuang_persen": 20.020707291620592
+  },
+  {
+   "sb_menit": 20,
+   "cadangan": 0,
+   "lolos_keliru_persen": 6.0794,
+   "keliru_dari_yang_lolos_persen": 9.443464105081334,
+   "makanan_aman_terbuang_persen": 4.49515328146681
+  },
+  {
+   "sb_menit": 20,
+   "cadangan": 15,
+   "lolos_keliru_persen": 3.0781,
+   "keliru_dari_yang_lolos_persen": 5.112681296632185,
+   "makanan_aman_terbuang_persen": 6.4123798149777285
+  },
+  {
+   "sb_menit": 20,
+   "cadangan": 30,
+   "lolos_keliru_persen": 1.1794,
+   "keliru_dari_yang_lolos_persen": 2.1049851059007048,
+   "makanan_aman_terbuang_persen": 10.143624070915921
+  },
+  {
+   "sb_menit": 20,
+   "cadangan": 45,
+   "lolos_keliru_persen": 0.3198,
+   "keliru_dari_yang_lolos_persen": 0.6165782030543564,
+   "makanan_aman_terbuang_persen": 15.553731653814712
+  },
+  {
+   "sb_menit": 20,
+   "cadangan": 60,
+   "lolos_keliru_persen": 0.0578,
+   "keliru_dari_yang_lolos_persen": 0.1211508915489917,
+   "makanan_aman_terbuang_persen": 21.93596794301563
+  },
+  {
+   "sb_menit": 30,
+   "cadangan": 0,
+   "lolos_keliru_persen": 6.8677,
+   "keliru_dari_yang_lolos_persen": 10.855809645147472,
+   "makanan_aman_terbuang_persen": 7.6114040821542135
+  },
+  {
+   "sb_menit": 30,
+   "cadangan": 15,
+   "lolos_keliru_persen": 4.119,
+   "keliru_dari_yang_lolos_persen": 6.973248053957602,
+   "makanan_aman_terbuang_persen": 9.979636737749688
+  },
+  {
+   "sb_menit": 30,
+   "cadangan": 30,
+   "lolos_keliru_persen": 2.1795999999999998,
+   "keliru_dari_yang_lolos_persen": 3.96857332738545,
+   "makanan_aman_terbuang_persen": 13.596368360437934
+  },
+  {
+   "sb_menit": 30,
+   "cadangan": 45,
+   "lolos_keliru_persen": 0.9889,
+   "keliru_dari_yang_lolos_persen": 1.9479534571298562,
+   "makanan_aman_terbuang_persen": 18.453243951226465
+  },
+  {
+   "sb_menit": 30,
+   "cadangan": 60,
+   "lolos_keliru_persen": 0.3795,
+   "keliru_dari_yang_lolos_persen": 0.8138903960933261,
+   "makanan_aman_terbuang_persen": 24.234247959987744
+  }
+ ]
+}
