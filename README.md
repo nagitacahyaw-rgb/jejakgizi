@@ -92,4 +92,4 @@ cd engine && python3 uji_aplikasi.py   # perlu Google Chrome
 | Alur aplikasi di Chrome | 54 dari 54 lulus |
 | Model foto | 86,5% benar pada 1.960 foto piring dari dataset terbuka |
 
-Angka ini membuktikan logika sesuai aturan yang kami tulis. Hasil laboratorium, foto wadah dapur, dan uji lapangan belum ada. Rincian dan batasnya ada di [engine/README.md](engine/README.md), termasuk sumber data dan lisensinya.
+Angka ini membuktikan logika sesuai aturan yang kami tulis. Rincian dan batasnya ada di [engine/README.md](engine/README.md), termasuk sumber data dan lisensinya.
