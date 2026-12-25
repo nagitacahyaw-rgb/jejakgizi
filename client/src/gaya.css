@@ -62,3 +62,6 @@ dialog{border-radius:26px;box-shadow:0 40px 90px -30px rgba(6,20,13,.7)}dialog .
 
 .merek{flex-direction:column;gap:7px}.merek svg{width:56px;height:56px}.merek>span.nm:last-child{display:block;font-size:16px;letter-spacing:-.03em;color:#fff}.merek .nm b{color:#F2C14A;font-weight:800}.atas svg.lg{width:36px;height:36px}.atas div b{color:#7FD1A2;font-weight:800}:root[data-tema=terang] .atas div b{color:#1F7A4D}
 @media(max-height:760px) and (min-width:761px){.merek svg{width:42px;height:42px}}
+@media(min-width:761px) and (max-width:1100px){.tm{grid-template-columns:minmax(0,1fr) 300px}.brt{grid-template-columns:56px minmax(0,1fr) 56px}.brt .pr{grid-column:1/-1}.pr .t{min-height:44px}.ft{grid-template-columns:minmax(0,190px) minmax(0,1fr)}.tb4 button{grid-template-columns:minmax(0,1fr) minmax(30px,70px) 42px}.kepala{flex-wrap:wrap;gap:12px}.kepala>div:first-child{flex:1 1 420px}}
+@media(min-width:761px) and (max-width:960px){.tm{grid-template-columns:minmax(0,1fr) 280px}.ft{grid-template-columns:minmax(0,1fr)}.pl.d3{grid-template-columns:minmax(0,1fr)}.pl.d3 .o{min-height:52px}.pl.d4{grid-template-columns:1fr 1fr}}
+@media(max-width:340px){main .t{white-space:normal;line-height:1.2;font-size:14px;padding-left:10px;padding-right:10px}}
