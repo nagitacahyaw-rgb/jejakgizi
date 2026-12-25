@@ -1,5 +1,9 @@
 <p align="center"><img src="docs/gambar/Logo_JejakGizi_Mendatar.png" alt="JejakGizi" width="420"></p>
 
+[![Uji](https://github.com/nagitacahyaw-rgb/jejakgizi/actions/workflows/uji.yml/badge.svg)](https://github.com/nagitacahyaw-rgb/jejakgizi/actions/workflows/uji.yml)
+
+**Coba langsung:** https://jejakgizi-public.vercel.app
+
 JejakGizi melacak setiap wadah sisa pangan dari dapur Makan Bergizi Gratis (MBG) sampai pengolah maggot *Black Soldier Fly* (BSF). Aplikasi mencatat berat dan kategori, menentukan jalur wadah lewat tiga gerbang, menerbitkan paspor limbah, lalu mencocokkan berat kirim dan terima melalui neraca massa.
 
 Dibuat untuk Sustainable Industry Hack 2026, Track 3 *Digital Circular Economy*.
@@ -45,7 +49,7 @@ flowchart LR
     K --> L[Laporan Format A dan B]
 ```
 
-Semua perhitungan berjalan di peramban dan data disimpan di perangkat. Versi ini belum memiliki server.
+Semua perhitungan berjalan di peramban dan data disimpan di perangkat. Versi ini belum memiliki server. Penjelasan tiap bagian ada di [docs/arsitektur.md](docs/arsitektur.md).
 
 ## Struktur
 
@@ -79,7 +83,9 @@ Pengujian:
 ```bash
 pip install -r requirements.txt
 npm test
-cd engine && python3 uji_aplikasi.py   # perlu Google Chrome
+python3 engine/uji_aplikasi.py      # alur aplikasi, perlu Google Chrome
+python3 engine/uji_tata_letak.py    # sembilan halaman di 21 lebar layar
+python3 engine/uji_keamanan.py      # masukan berbahaya
 ```
 
 ## Keamanan
@@ -97,6 +103,8 @@ cd engine && python3 uji_aplikasi.py   # perlu Google Chrome
 | Kombinasi masukan | 309.876 melanggar aturan, 0 lolos keliru |
 | Python dibanding web | 312.768 kombinasi, 0 perbedaan |
 | Alur aplikasi di Chrome | 54 dari 54 lulus |
+| Tata letak | 9 halaman di 21 lebar layar, 0 masalah |
+| Masukan berbahaya | 8 dari 8 lulus |
 | Model foto | 86,5% benar pada 1.960 foto piring dari dataset terbuka |
 
 Angka ini membuktikan logika sesuai aturan yang kami tulis. Rincian dan batasnya ada di [engine/README.md](engine/README.md), termasuk sumber data dan lisensinya.
